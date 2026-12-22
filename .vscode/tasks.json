@@ -1,0 +1,40 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "bigDawg: Build (Simulator)",
+            "type": "shell",
+            "command": "xcodebuild",
+            "args": [
+                "-project",
+                "bigDawg.xcodeproj",
+                "-scheme",
+                "bigDawg",
+                "-destination",
+                "generic/platform=iOS Simulator",
+                "build"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "bigDawg: Test (Simulator)",
+            "type": "shell",
+            "command": "xcodebuild",
+            "args": [
+                "-project",
+                "bigDawg.xcodeproj",
+                "-scheme",
+                "bigDawg",
+                "-destination",
+                "generic/platform=iOS Simulator",
+                "test"
+            ],
+            "group": "test",
+            "problemMatcher": []
+        }
+    ]
+}

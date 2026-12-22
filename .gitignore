@@ -1,19 +1,16 @@
-# Xcode
-build/
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+.env
+.env.*
+!.env.example
+
 DerivedData/
-*.moved-aside
-*.xccheckout
-*.xcscmblueprint
-*.xcodeproj/project.xcworkspace/xcuserdata/
-*.xcodeproj/xcuserdata/
-*.xcworkspace/xcshareddata/
-*.xcworkspace/xcuserdata/
-
-# Swift Package Manager
+xcuserdata/
 .build/
-Packages/
 
-# macOS & VS Code
 .DS_Store
 .vscode/*
 !.vscode/settings.json
